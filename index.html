@@ -5,151 +5,307 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>تنزيل WAI PAL</title>
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preload" href="fonts/readex-pro-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/readex-pro-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script src="app.js"></script>
 </head>
 <body>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-min" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-max" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></symbol>
+  <symbol id="i-chats" viewBox="0 0 24 24"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/><path d="M20.7 3.3 9.34 14.66"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13"/><path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11"/><path d="m9 15 6-6"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></symbol>
+  <symbol id="i-lang" viewBox="0 0 24 24"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/><path d="M12 10v6"/><path d="m15 13-3 3-3-3"/></symbol>
+  <symbol id="i-file-down" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 36 16"><path d="M34 8H6M12 2 5 8l7 6"/></symbol>
+</svg>
+
 <a class="skip" href="#main" data-i18n="skip">انتقل إلى المحتوى</a>
 
-<header class="top">
-  <div class="brand"><img src="img/favicon.png" width="36" height="36" alt=""><span class="brand-name">WAI PAL</span></div>
-  <button type="button" id="lang" class="lang" lang="en" aria-label="English">English</button>
+<header class="hd" id="top">
+  <div class="wrap hd-in">
+    <a class="wm" href="#top" aria-label="WAI PAL"><img src="img/icon-blue.png" width="36" height="36" alt=""><b>WAI <i>PAL</i></b></a>
+    <nav class="nav" aria-label="أقسام الصفحة" data-i18n-aria="nav_label">
+      <a href="#features" data-i18n="nav1">وش يسوي</a>
+      <a href="#install" class="desk-only" data-i18n="nav2">التنزيل والتثبيت</a>
+      <a href="#help" data-i18n="nav3">مساعدة</a>
+    </nav>
+    <span class="hd-gap"></span>
+    <a id="hd-dl" class="btn b1 hd-dl js-dl" hidden href="https://github.com/Amx1d/WAI-PAL-Releases/releases/latest/download/WAI-PAL-Setup.exe" rel="noopener"><svg class="ic s18"><use href="#i-download"/></svg><span data-i18n="hd_dl">تنزيل</span></a>
+    <button type="button" id="theme" class="lg sq" aria-pressed="false" aria-label="الوضع الليلي" data-i18n-aria="theme"><svg class="ic s19 ic-moon"><use href="#i-moon"/></svg><svg class="ic s19 ic-sun"><use href="#i-sun"/></svg></button>
+    <button type="button" id="lang" class="lg" lang="en"><svg class="ic s18"><use href="#i-globe"/></svg><span id="lang-t">English</span></button>
+  </div>
 </header>
 
 <main id="main">
 
-  <!-- DL-01 / DL-03 -->
-  <section class="hero">
-    <div class="hero-text">
-      <h1 data-i18n="title">نزّل WAI PAL على كمبيوترك</h1>
-      <p class="lead" data-i18n="lead">واتساب وبيانات العملاء والمتابعات والحملات، كلها في برنامج واحد.</p>
+  <!-- Top -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <p class="who">
+          <span class="faces" aria-hidden="true"><span class="face"><img src="img/avatar-blue.png" width="120" height="120" alt=""></span><span class="face"><img src="img/avatar-pink.png" width="120" height="121" alt=""></span></span>
+          <span class="eb" data-i18n="eyebrow">للمحصّلين · على ويندوز</span>
+        </p>
+        <h1 data-i18n="title">شغل التحصيل كله في برنامج واحد</h1>
+        <p class="lead" data-i18n="lead">أرقام واتساب ومحفظة العملاء والمتابعات والحملات، كلها قدامك. والمتابعة تنحفظ في موقع الشركة بدالك.</p>
 
-      <div id="dl-block">
-        <a id="dl" class="btn btn-primary btn-lg" href="https://github.com/Amx1d/WAI-PAL-Releases/releases/latest/download/WAI-PAL-Setup.exe" rel="noopener">
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span data-i18n="btn">تنزيل لويندوز</span>
-        </a>
-        <p id="dl-meta" class="meta" aria-live="polite"></p>
-        <p id="dl-started" class="started" hidden><strong data-i18n="started">بدأ التنزيل</strong> · <a id="dl-retry" href="https://github.com/Amx1d/WAI-PAL-Releases/releases/latest/download/WAI-PAL-Setup.exe" rel="noopener" data-i18n="retry">ما بدأ؟ نزّله مرة ثانية</a></p>
-        <p id="dl-soon" class="notice" hidden><span data-i18n="soon">النسخة الأولى تنزل قريب</span> · <a href="https://chat.whatsapp.com/GSMfw4utVFZAqnwoIeAFAb" rel="noopener" data-i18n="soon_link">تابع الأخبار في المجتمع</a></p>
-        <p id="dl-mac" class="notice" hidden data-i18n="mac">WAI PAL يشتغل على ويندوز بس</p>
-      </div>
-
-      <!-- DL-02 phone -->
-      <div id="phone-block" hidden>
-        <h2 class="phone-h" data-i18n="phone_h">افتح هذي الصفحة من كمبيوترك</h2>
-        <p data-i18n="phone_p">WAI PAL برنامج للكمبيوتر (ويندوز)، وما يشتغل على الجوال. أرسل الرابط لنفسك وافتحه من الكمبيوتر.</p>
-        <div class="stack">
-          <a id="wa-self" class="btn btn-primary btn-lg" href="#" rel="noopener" data-i18n="phone_wa">أرسل الرابط لنفسي على واتساب</a>
-          <button type="button" id="copy" class="btn btn-secondary btn-lg" data-i18n="phone_copy">انسخ الرابط</button>
+        <div id="dl-block" class="dl-block">
+          <a id="dl" class="btn b1 bx js-dl" href="https://github.com/Amx1d/WAI-PAL-Releases/releases/latest/download/WAI-PAL-Setup.exe" rel="noopener"><svg class="ic s22"><use href="#i-download"/></svg><span data-i18n="btn">تنزيل لويندوز</span></a>
+          <p class="sm meta js-meta" aria-live="polite"></p>
+          <p class="started js-started" hidden><strong data-i18n="started">بدأ التنزيل.</strong> <a class="js-retry" href="https://github.com/Amx1d/WAI-PAL-Releases/releases/latest/download/WAI-PAL-Setup.exe" rel="noopener" data-i18n="retry">ما بدأ؟ نزّله مرة ثانية</a></p>
+          <p class="notice js-soon" hidden><span data-i18n="soon">النسخة الأولى تنزل قريب</span> · <a href="https://chat.whatsapp.com/GSMfw4utVFZAqnwoIeAFAb" rel="noopener" data-i18n="soon_link">تابع الأخبار في المجتمع</a></p>
+          <p class="notice js-mac" hidden data-i18n="mac">WAI PAL يشتغل على ويندوز بس</p>
+          <a class="warn-link" href="#install"><svg class="ic s17"><use href="#i-shield"/></svg><span data-i18n="warn_link">ويندوز بيطلع لك تنبيه أول مرة. شوف وش تسوي</span></a>
         </div>
-        <p class="meta" aria-live="polite" id="copy-msg" hidden></p>
-        <p class="meta"><span data-i18n="phone_type">أو اكتب هذا العنوان في متصفح الكمبيوتر:</span></p>
-        <p class="addr" dir="ltr" lang="en">amx1d.github.io/wai-pal</p>
-      </div>
-    </div>
 
-    <div class="panel" aria-hidden="true">
-      <img src="img/mascot.png" width="384" height="384" alt="" decoding="async">
+        <!-- Phone: no download button -->
+        <div id="phone-block" class="card phone-card" hidden>
+          <h2 class="h3 phone-h"><svg class="ic s22"><use href="#i-monitor"/></svg><span data-i18n="phone_h">افتح هذي الصفحة من كمبيوترك</span></h2>
+          <p class="tx" data-i18n="phone_p">WAI PAL برنامج للكمبيوتر (ويندوز)، وما يشتغل على الجوال. أرسل الرابط لنفسك وافتحه من الكمبيوتر.</p>
+          <a id="wa-self" class="btn b1 wide" href="https://wa.me/?text=https%3A%2F%2Famx1d.github.io%2Fwai-pal%2F" rel="noopener"><svg class="ic s20"><use href="#i-chat"/></svg><span data-i18n="phone_wa">أرسل الرابط لنفسي على واتساب</span></a>
+          <button type="button" id="copy" class="btn bs wide"><svg class="ic s20"><use href="#i-copy"/></svg><span id="copy-t" data-i18n="phone_copy">انسخ الرابط</span></button>
+          <p class="sm" data-i18n="phone_type">أو اكتب هذا العنوان في متصفح الكمبيوتر:</p>
+          <p class="addr ltr" lang="en">amx1d.github.io/wai-pal</p>
+          <p class="sr" id="copy-live" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="hv" id="hv">
+        <figure class="win hv-win">
+          <div class="win-bar" aria-hidden="true"><img src="img/icon-blue.png" width="16" height="16" alt=""><span>WAI PAL</span><svg class="ic s13"><use href="#i-min"/></svg><svg class="ic s11"><use href="#i-max"/></svg><svg class="ic s13"><use href="#i-x"/></svg></div>
+          <img id="hero-shot" class="shot" src="img/screen-home.jpg" width="1280" height="800" alt="شاشة الرئيسية في WAI PAL: وعود اليوم وقائمة «يحتاج انتباهك»" data-i18n-alt="alt_home" decoding="async">
+        </figure>
+        <div class="vid-frame" id="vid-frame">
+          <a class="vid" id="vid" href="media/wai-pal.mp4">
+            <img src="img/video-cover.jpg" width="540" height="960" alt="" decoding="async">
+            <span class="vid-play" aria-hidden="true"><svg class="ic s24"><use href="#i-play"/></svg></span>
+            <b class="vid-label" data-i18n="vid_btn">شغّل الفيديو</b>
+            <span class="vid-time ltr" aria-hidden="true">1:20</span>
+          </a>
+        </div>
+        <p class="sm hv-cap" data-i18n="shots_note">شاشات من البرنامج، ببيانات وهمية</p>
+      </div>
     </div>
   </section>
 
-  <!-- Windows warning -->
-  <section id="steps" class="block desk-only" tabindex="-1" aria-labelledby="warn-h">
-    <h2 id="warn-h" data-i18n="warn_h">ويندوز بيطلع لك تنبيه أول مرة، وهذا متوقع</h2>
-    <p data-i18n="warn_p">WAI PAL برنامج جديد وما عليه توقيع مدفوع، فويندوز ما يعرف الناشر. يصير مرة وحدة وقت التثبيت، والتحديثات بعدها تنزل لحالها.</p>
-
-    <div class="safety" role="note">
-      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6l8-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <p data-i18n="safety">قبل «تشغيل على أي حال»، تأكد من شيئين: نزّلته من هذي الصفحة، واسم الملف يبدأ بـ <bdi dir="ltr" lang="en">WAI-PAL-Setup</bdi>. لو الاسم غير، لا تشغّله وكلّمنا.</p>
+  <!-- Phone only: the video in its own section -->
+  <section class="sec vsec phone-only rv" id="video" aria-labelledby="video-h">
+    <div class="wrap">
+      <h2 id="video-h" data-i18n="vid_h">شوف WAI PAL في 80 ثانية</h2>
+      <p class="lead" data-i18n="vid_p">فيديو قصير يوريك يوم المحصّل مع WAI PAL، من الصباح لين آخر متابعة.</p>
+      <ul class="vlist">
+        <li><svg class="ic s18"><use href="#i-sun"/></svg><span data-i18n="vid_l1">كل صباح: وش يحتاج انتباهك</span></li>
+        <li><svg class="ic s18"><use href="#i-chats"/></svg><span data-i18n="vid_l2">المحادثة والمتابعة السريعة</span></li>
+        <li><svg class="ic s18"><use href="#i-send"/></svg><span data-i18n="vid_l3">إرسال بالرابط والحملات</span></li>
+        <li><svg class="ic s18"><use href="#i-users"/></svg><span data-i18n="vid_l4">العميل المشترك</span></li>
+      </ul>
+      <p class="sm" data-i18n="vid_note">يشتغل لما تضغط عليه بس. بالعربي.</p>
+      <div class="vslot" id="vslot"></div>
     </div>
+  </section>
 
-    <ol class="steps">
-      <li>
-        <span class="num">1</span>
-        <svg class="pic" viewBox="0 0 240 150" role="img" aria-labelledby="p1t">
-          <title id="p1t" data-i18n="p1t">رسم توضيحي: ملف التثبيت</title>
-          <rect width="240" height="150" rx="10" class="pic-bg"/>
-          <path d="M92 24h42l22 22v70a6 6 0 0 1-6 6H92a6 6 0 0 1-6-6V30a6 6 0 0 1 6-6z" class="pic-file"/>
-          <path d="M134 24v22h22" class="pic-fold"/>
-          <rect x="100" y="66" width="42" height="30" rx="5" class="pic-chip"/>
-          <text x="121" y="86" text-anchor="middle" class="pic-chip-t">EXE</text>
-          <text x="121" y="136" text-anchor="middle" class="pic-t" lang="en" direction="ltr">WAI-PAL-Setup.exe</text>
-          <path d="M150 96l0 22 6-5 4 9 4-2-4-9 8 0z" class="pic-cursor"/>
-        </svg>
-        <h3 data-i18n="s1h">افتح الملف</h3>
-        <p data-i18n="s1p">اضغط مرتين على <bdi dir="ltr" lang="en">WAI-PAL-Setup.exe</bdi> من مجلد التنزيلات.</p>
-      </li>
-      <li>
-        <span class="num">2</span>
-        <svg class="pic" viewBox="0 0 240 150" role="img" aria-labelledby="p2t">
-          <title id="p2t" data-i18n="p2t">رسم توضيحي: نافذة تنبيه ويندوز، رابط مزيد من المعلومات</title>
-          <rect width="240" height="150" rx="10" class="pic-bg"/>
-          <rect x="20" y="14" width="200" height="122" rx="6" class="pic-win-blue"/>
-          <rect x="34" y="28" width="172" height="8" rx="3" class="pic-line-w"/>
-          <rect x="34" y="44" width="130" height="5" rx="2" class="pic-line-w2"/>
-          <rect x="34" y="55" width="150" height="5" rx="2" class="pic-line-w2"/>
-          <rect x="62" y="68" width="116" height="36" rx="6" class="pic-hl"/>
-          <text x="120" y="84" text-anchor="middle" class="pic-link">مزيد من المعلومات</text>
-          <text x="120" y="98" text-anchor="middle" class="pic-link-s" lang="en" direction="ltr">More info</text>
-          <rect x="150" y="112" width="56" height="16" rx="3" class="pic-btn-off"/>
-        </svg>
-        <h3 data-i18n="s2h">اضغط «مزيد من المعلومات»</h3>
-        <p data-i18n="s2p">في ويندوز بالعربي: «مزيد من المعلومات». في ويندوز بالإنجليزي: <bdi dir="ltr" lang="en">More info</bdi>.</p>
-      </li>
-      <li>
-        <span class="num">3</span>
-        <svg class="pic" viewBox="0 0 240 150" role="img" aria-labelledby="p3t">
-          <title id="p3t" data-i18n="p3t">رسم توضيحي: زر تشغيل على أي حال</title>
-          <rect width="240" height="150" rx="10" class="pic-bg"/>
-          <rect x="20" y="14" width="200" height="122" rx="6" class="pic-win-blue"/>
-          <rect x="34" y="28" width="172" height="8" rx="3" class="pic-line-w"/>
-          <rect x="34" y="44" width="110" height="5" rx="2" class="pic-line-w2"/>
-          <rect x="34" y="55" width="140" height="5" rx="2" class="pic-line-w2"/>
-          <rect x="30" y="100" width="70" height="28" rx="5" class="pic-btn-off"/>
-          <rect x="108" y="98" width="106" height="32" rx="6" class="pic-hl"/>
-          <text x="161" y="110" text-anchor="middle" class="pic-link">تشغيل على أي حال</text>
-          <text x="161" y="123" text-anchor="middle" class="pic-link-s" lang="en" direction="ltr">Run anyway</text>
-        </svg>
-        <h3 data-i18n="s3h">اضغط «تشغيل على أي حال»</h3>
-        <p data-i18n="s3p">بالإنجليزي: <bdi dir="ltr" lang="en">Run anyway</bdi>.</p>
-      </li>
-    </ol>
-    <p class="meta" data-i18n="pics">الصور رسومات توضيحية، مو أزرار.</p>
-    <p class="after" data-i18n="after">بعدها يتثبّت لحاله ويفتح. ما يحتاج صلاحيات مدير.</p>
+  <!-- What it does -->
+  <section class="sec alt" id="features" aria-labelledby="features-h">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <h2 id="features-h" data-i18n="f_h">وش يسوي WAI PAL؟</h2>
+        <p class="lead" data-i18n="f_lead">اللي كان ياخذ منك نسخ ولصق بين ثلاث شاشات، صار في مكان واحد.</p>
+      </div>
+
+      <div class="rows">
+        <div class="row rv">
+          <div class="row-t">
+            <span class="num ltr" aria-hidden="true">01</span>
+            <h3 data-i18n="f1_h">من المحادثة نفسها، المتابعة تنحفظ في موقع الشركة</h3>
+            <p class="tx" data-i18n="f1_p">اضغط «متابعة سريعة» جنب المحادثة واختر الحالة، والبرنامج يحفظها في موقع الشركة بدالك.</p>
+          </div>
+          <div class="row-w"><figure class="win">
+            <div class="win-bar" aria-hidden="true"><img src="img/icon-blue.png" width="16" height="16" alt=""><span>WAI PAL</span><svg class="ic s13"><use href="#i-min"/></svg><svg class="ic s11"><use href="#i-max"/></svg><svg class="ic s13"><use href="#i-x"/></svg></div>
+            <img class="shot" src="img/screen-followup.jpg" width="1280" height="800" alt="شاشة المحادثة ولوحة «متابعة سريعة» جنبها" data-i18n-alt="alt_followup" loading="lazy" decoding="async">
+          </figure></div>
+        </div>
+        <div class="row rv">
+          <div class="row-t">
+            <span class="num ltr" aria-hidden="true">02</span>
+            <h3 data-i18n="f2_h">كل صباح، يقول لك وش يحتاج انتباهك</h3>
+            <p class="tx" data-i18n="f2_p">وعود اليوم، ومتابعات ما انحفظت، ورقم انقطع: كلها في الرئيسية.</p>
+          </div>
+          <div class="row-w"><figure class="win">
+            <div class="win-bar" aria-hidden="true"><img src="img/icon-blue.png" width="16" height="16" alt=""><span>WAI PAL</span><svg class="ic s13"><use href="#i-min"/></svg><svg class="ic s11"><use href="#i-max"/></svg><svg class="ic s13"><use href="#i-x"/></svg></div>
+            <img class="shot" src="img/screen-home.jpg" width="1280" height="800" alt="شاشة الرئيسية في WAI PAL: وعود اليوم وقائمة «يحتاج انتباهك»" data-i18n-alt="alt_home" loading="lazy" decoding="async">
+          </figure></div>
+        </div>
+        <div class="row rv">
+          <div class="row-t">
+            <span class="num ltr" aria-hidden="true">03</span>
+            <h3 data-i18n="f4_h">المحفظة من Excel أو درايف</h3>
+            <p class="tx" data-i18n="f4_p">استورد ملف العملاء بضغطة، ودوّر بالاسم أو فلتر اللي عندهم وعد.</p>
+          </div>
+          <div class="row-w"><figure class="win">
+            <div class="win-bar" aria-hidden="true"><img src="img/icon-blue.png" width="16" height="16" alt=""><span>WAI PAL</span><svg class="ic s13"><use href="#i-min"/></svg><svg class="ic s11"><use href="#i-max"/></svg><svg class="ic s13"><use href="#i-x"/></svg></div>
+            <img class="shot" src="img/screen-wallet.jpg" width="1280" height="800" alt="شاشة بيانات العملاء: جدول المحفظة وبطاقة عميل" data-i18n-alt="alt_wallet" loading="lazy" decoding="async">
+          </figure></div>
+        </div>
+        <div class="row rv">
+          <div class="row-t">
+            <span class="num ltr" aria-hidden="true">04</span>
+            <h3 data-i18n="f5_h">حملات بالدور وبهدوء</h3>
+            <p class="tx" data-i18n="f5_p">تمشي بين أرقامك بفواصل، وتكمل لحالها بكرة.</p>
+          </div>
+          <div class="row-w"><figure class="win">
+            <div class="win-bar" aria-hidden="true"><img src="img/icon-blue.png" width="16" height="16" alt=""><span>WAI PAL</span><svg class="ic s13"><use href="#i-min"/></svg><svg class="ic s11"><use href="#i-max"/></svg><svg class="ic s13"><use href="#i-x"/></svg></div>
+            <img class="shot" src="img/screen-campaigns.jpg" width="1280" height="900" alt="شاشة الحملات: حملات شغّالة ومجدولة وخالصة" data-i18n-alt="alt_campaigns" loading="lazy" decoding="async">
+          </figure></div>
+        </div>
+      </div>
+
+      <div class="grid rv">
+        <article class="card fc"><svg class="ic s22 at"><use href="#i-chats"/></svg><h3 data-i18n="f3_h">كل أرقام واتساب في نافذة وحدة</h3><p class="tx" data-i18n="f3_p">اربط أرقامك بمسح الكود، ورد على الكل من مكان واحد.</p></article>
+        <article class="card fc"><svg class="ic s22 at"><use href="#i-send"/></svg><h3 data-i18n="f6_h">اختر العملاء، والرسالة توصل لكل واحد باسمه</h3><p class="tx" data-i18n="f6_p">إرسال بالرابط: من أرقامك بالدور، ومتابعة كل واحد تنحفظ لحالها.</p></article>
+        <article class="card fc"><svg class="ic s22 at"><use href="#i-link"/></svg><h3 data-i18n="f7_h">رابط السداد يوصل بضغطة</h3><p class="tx" data-i18n="f7_p">رسالة وحدة فيها مديونيات العميل وروابطها، والمتابعة تنحفظ لحالها.</p></article>
+        <article class="card fc"><svg class="ic s22 at"><use href="#i-users"/></svg><h3 data-i18n="f8_h">عميل مشترك؟ شاركه بصورة</h3><p class="tx" data-i18n="f8_p">البرنامج ينبّهك لو العميل مشترك مع زميل، ويجهّز لك صورة تنسخها وترسلها له.</p></article>
+        <article class="card fc"><svg class="ic s22 at"><use href="#i-moon"/></svg><h3 data-i18n="f9_h">يكلّمك بصيغتك، وفيه وضع ليلي</h3><p class="tx" data-i18n="f9_p">سواء كنت أنت أو أنتِ، وبالعربي أو الإنجليزي.</p></article>
+        <article class="card fc soon-c"><span class="fc-top"><svg class="ic s22 wa"><use href="#i-lang"/></svg><span class="soon" data-i18n="soon_badge">قريب</span></span><h3 data-i18n="s1_h">الترجمة</h3><p class="tx" data-i18n="s1_p">عميل يكتب بلغة ثانية؟ WAI PAL يترجمها لك.</p></article>
+        <article class="card fc soon-c"><span class="fc-top"><svg class="ic s22 wa"><use href="#i-flame"/></svg><span class="soon" data-i18n="soon_badge">قريب</span></span><h3 data-i18n="s2_h">روح التحدي</h3><p class="tx" data-i18n="s2_p">أيام ورا بعض، وترتيب بين الزملاء.</p></article>
+        <article class="card fc lock-c"><svg class="ic s24 ok"><use href="#i-lock"/></svg><h3 data-i18n="lock">بياناتك مشفّرة على جهازك بس.</h3></article>
+      </div>
+      <p class="sm center shots-note" data-i18n="shots_note">شاشات من البرنامج، ببيانات وهمية</p>
+    </div>
+  </section>
+
+  <!-- Windows warning and install -->
+  <section class="sec desk-only" id="install" tabindex="-1" aria-labelledby="install-h">
+    <div class="wrap inst">
+      <div class="inst-head rv">
+        <div class="inst-t">
+          <h2 id="install-h" data-i18n="warn_h">ويندوز بيطلع لك تنبيه أول مرة، وهذا متوقع</h2>
+          <p class="tx big" data-i18n="warn_p">WAI PAL برنامج جديد وما عليه توقيع مدفوع، فويندوز ما يعرف الناشر. يصير مرة وحدة وقت التثبيت، والتحديثات بعدها تنزل لحالها.</p>
+        </div>
+        <div class="inst-dl">
+          <a class="btn b1 js-dl" href="https://github.com/Amx1d/WAI-PAL-Releases/releases/latest/download/WAI-PAL-Setup.exe" rel="noopener"><svg class="ic s18"><use href="#i-download"/></svg><span data-i18n="btn">تنزيل لويندوز</span></a>
+          <span class="sm js-meta"></span>
+          <span class="started sm js-started" hidden><strong data-i18n="started">بدأ التنزيل.</strong> <a class="js-retry" href="https://github.com/Amx1d/WAI-PAL-Releases/releases/latest/download/WAI-PAL-Setup.exe" rel="noopener" data-i18n="retry">ما بدأ؟ نزّله مرة ثانية</a></span>
+          <span class="sm js-soon" hidden data-i18n="soon">النسخة الأولى تنزل قريب</span>
+          <span class="sm js-mac" hidden data-i18n="mac">WAI PAL يشتغل على ويندوز بس</span>
+        </div>
+      </div>
+
+      <div class="safety rv" role="note">
+        <svg class="ic s22 wa"><use href="#i-shield"/></svg>
+        <p data-i18n="safety">قبل «تشغيل على أي حال»، تأكد من شيئين: نزّلته من هذي الصفحة، واسم الملف يبدأ بـ <b class="ltr" lang="en">WAI-PAL-Setup</b>. لو الاسم غير، لا تشغّله وكلّمنا.</p>
+      </div>
+
+      <ol class="steps rv">
+        <li>
+          <div class="pic pic-dl" dir="ltr" lang="en" role="img" aria-label="رسم: الملف WAI-PAL-Setup.exe في مجلد التنزيلات" data-i18n-aria="alt_step1">
+            <div class="pd-head"><svg class="ic s16"><use href="#i-folder"/></svg>Downloads</div>
+            <div class="pd-file on"><svg class="ic s20"><use href="#i-file-down"/></svg><span class="pd-name">WAI-PAL-Setup.exe</span><span class="dot d24">1</span></div>
+            <div class="pd-file"><svg class="ic s20"><use href="#i-file"/></svg><span class="pd-name">report.pdf</span></div>
+          </div>
+          <div class="step-t"><span class="dot d28" aria-hidden="true">1</span><div><h3 data-i18n="s1h">افتح الملف</h3><p class="tx" data-i18n="s1p">اضغط مرتين على <span class="ltr" lang="en">WAI-PAL-Setup.exe</span> من مجلد التنزيلات.</p></div></div>
+        </li>
+        <li>
+          <div class="pic pic-win" dir="ltr">
+            <img src="img/win-more-info.jpg" width="900" height="414" alt="نافذة تنبيه ويندوز، وعليها علامة على الرابط More info" data-i18n-alt="alt_step2" loading="lazy" decoding="async">
+            <span class="ring r2" aria-hidden="true"></span>
+            <span class="mark m2" aria-hidden="true"><svg class="arrow"><use href="#i-arrow"/></svg><span class="dot d26">2</span></span>
+          </div>
+          <div class="step-t"><span class="dot d28" aria-hidden="true">2</span><div><h3 data-i18n="s2h">اضغط «مزيد من المعلومات»</h3><p class="tx" data-i18n="s2p">في ويندوز بالإنجليزي: <span class="ltr" lang="en">More info</span>.</p></div></div>
+        </li>
+        <li>
+          <div class="pic pic-win" dir="ltr">
+            <img src="img/win-run-anyway.jpg" width="900" height="414" alt="نافذة تنبيه ويندوز، وعليها علامة على الزر Run anyway" data-i18n-alt="alt_step3" loading="lazy" decoding="async">
+            <span class="ring r3" aria-hidden="true"></span>
+            <span class="mark m3" aria-hidden="true"><span class="dot d26">3</span><svg class="arrow flip"><use href="#i-arrow"/></svg></span>
+          </div>
+          <div class="step-t"><span class="dot d28" aria-hidden="true">3</span><div><h3 data-i18n="s3h">اضغط «تشغيل على أي حال»</h3><p class="tx" data-i18n="s3p">بالإنجليزي: <span class="ltr" lang="en">Run anyway</span>.</p></div></div>
+        </li>
+      </ol>
+      <p class="sm" data-i18n="pics">الصور من ويندوز بالإنجليزي. عندك ممكن تكون بالعربي، والمكان نفسه.</p>
+      <p class="after"><svg class="ic s19 ok"><use href="#i-check"/></svg><span data-i18n="after">بعدها يتثبّت لحاله ويفتح. ما يحتاج صلاحيات مدير.</span></p>
+
+      <div class="card next rv">
+        <h3 data-i18n="next_h">وبعد ما يفتح؟</h3>
+        <ol>
+          <li><svg class="ic s17 ok"><use href="#i-check"/></svg><span data-i18n="next1">سجّل حسابك</span></li>
+          <li><svg class="ic s17 ok"><use href="#i-check"/></svg><span data-i18n="next2">اختر شركتك واربط دخولك</span></li>
+          <li><svg class="ic s17 ok"><use href="#i-check"/></svg><span data-i18n="next3">اربط واتساب بمسح الكود</span></li>
+          <li><svg class="ic s17 ok"><use href="#i-check"/></svg><span data-i18n="next4">استورد محفظتك</span></li>
+        </ol>
+      </div>
+      <p class="sm next-line" data-i18n="next_line">و«كيف أبدأ؟» داخل البرنامج يمشي معك خطوة خطوة.</p>
+    </div>
   </section>
 
   <!-- Help -->
-  <section class="block desk-only" aria-labelledby="help-h">
-    <h2 id="help-h" data-i18n="help_h">تحتاج مساعدة؟</h2>
-    <details>
-      <summary data-i18n="q1">المتصفح يقول الملف ما ينزل عادةً؟</summary>
-      <p data-i18n="a1">في Edge: اضغط ⋯ جنب الملف، ثم «احتفاظ» (<bdi dir="ltr" lang="en">Keep</bdi>)، ثم «احتفاظ على أي حال» (<bdi dir="ltr" lang="en">Keep anyway</bdi>).</p>
-    </details>
-    <details>
-      <summary data-i18n="q2">ما يطلع لك «تشغيل على أي حال»؟</summary>
-      <p data-i18n="a2">بعض أجهزة ويندوز 11 الجديدة تمنع البرامج غير الموقّعة. لا تغيّر إعدادات الحماية، كلّمنا ونشوفه معك.</p>
-    </details>
-  </section>
-
-  <section class="cards" aria-label="WAI PAL">
-    <article class="card">
-      <h2 data-i18n="sup_h">دعم WAI PAL</h2>
-      <p data-i18n="sup_p">راسلنا على واتساب ونمشي معك خطوة خطوة.</p>
-      <a class="btn btn-primary" href="https://wa.me/966539866936" rel="noopener" data-i18n="sup_b">راسل الدعم</a>
-    </article>
-    <article class="card">
-      <h2 data-i18n="com_h">مجتمع WAI PAL</h2>
-      <p data-i18n="com_p">أخبار النسخ وأسئلة المحصّلين. لا ترسل فيه بيانات عملاء.</p>
-      <a class="btn btn-secondary" href="https://chat.whatsapp.com/GSMfw4utVFZAqnwoIeAFAb" rel="noopener" data-i18n="com_b">ادخل المجتمع</a>
-    </article>
+  <section class="sec alt" id="help" aria-labelledby="help-h">
+    <div class="wrap help rv">
+      <div>
+        <h2 id="help-h" data-i18n="help_h">تحتاج مساعدة؟</h2>
+        <div class="faq">
+          <details open>
+            <summary><span data-i18n="q1">المتصفح يقول الملف ما ينزل عادةً؟</span><span class="pm" aria-hidden="true"></span></summary>
+            <p class="tx" data-i18n="a1">في Edge: اضغط ⋯ جنب الملف، ثم «احتفاظ» (<span class="ltr" lang="en">Keep</span>)، ثم «احتفاظ على أي حال» (<span class="ltr" lang="en">Keep anyway</span>).</p>
+          </details>
+          <details>
+            <summary><span data-i18n="q2">ما يطلع لك «تشغيل على أي حال»؟</span><span class="pm" aria-hidden="true"></span></summary>
+            <p class="tx" data-i18n="a2">بعض أجهزة ويندوز 11 الجديدة تمنع البرامج غير الموقّعة. لا تغيّر إعدادات الحماية، كلّمنا ونشوفه معك.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="q3">يشتغل على ماك أو على الجوال؟</span><span class="pm" aria-hidden="true"></span></summary>
+            <p class="tx" data-i18n="a3">لا. ويندوز 10 أو 11 بس.</p>
+          </details>
+        </div>
+      </div>
+      <div class="help-cards">
+        <article class="card hc">
+          <span class="hc-ic"><svg class="ic s21 at"><use href="#i-chat"/></svg></span>
+          <h3 data-i18n="sup_h">دعم WAI PAL</h3>
+          <p class="tx" data-i18n="sup_p">راسلنا على واتساب ونمشي معك خطوة خطوة.</p>
+          <a class="btn b1" href="https://wa.me/966539866936" rel="noopener" data-i18n="sup_b">راسل الدعم</a>
+        </article>
+        <article class="card hc">
+          <span class="hc-ic"><svg class="ic s21 at"><use href="#i-users"/></svg></span>
+          <h3 data-i18n="com_h">مجتمع WAI PAL</h3>
+          <p class="tx" data-i18n="com_p">أخبار النسخ وأسئلة المحصّلين. لا ترسل فيه بيانات عملاء.</p>
+          <a class="btn bs" href="https://chat.whatsapp.com/GSMfw4utVFZAqnwoIeAFAb" rel="noopener" data-i18n="com_b">ادخل المجتمع</a>
+        </article>
+      </div>
+    </div>
   </section>
 </main>
 
-<footer class="foot"><span data-i18n="foot">بدون تسجيل أو أسعار أو تتبع أو كوكيز.</span></footer>
+<footer class="ft">
+  <div class="wrap ft-in">
+    <a class="wm sm-wm" href="#top" aria-label="WAI PAL"><img src="img/icon-blue.png" width="28" height="28" alt="" loading="lazy"><b>WAI <i>PAL</i></b></a>
+    <p class="sm ft-t"><span data-i18n="foot1">WAI PAL أداة مستقلة، وما هي تابعة لواتساب.</span> <span data-i18n="foot2">بدون تسجيل ولا تتبّع ولا كوكيز.</span></p>
+    <span class="sm ltr">© 2026 WAI PAL</span>
+  </div>
+</footer>
 
-<script src="app.js"></script>
 </body>
 </html>
