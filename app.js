@@ -128,6 +128,8 @@
 
   function init() {
     var $ = function (id) { return document.getElementById(id); };
+    // the footer year is always this year (no year written in the page)
+    $('yr').textContent = ' ' + new Date().getFullYear();
     var all = function (sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); };
     var ATTRS = [['data-i18n', null], ['data-i18n-alt', 'alt'], ['data-i18n-aria', 'aria-label']];
 
